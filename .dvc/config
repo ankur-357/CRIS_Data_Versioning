@@ -1,4 +1,4 @@
 [core]
     remote = mydrive
 ['remote "mydrive"']
-    url = gdrive://1K02dzM1h6ClmdTPK6rx4NWeXAHqv6BK7/Data_Files_CRIS
+    url = gdrive://1K02dzM1h6CImdTPK6rx4NWeXAHqv6BK7/Data_Files_CRIS
